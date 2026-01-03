@@ -1,0 +1,2 @@
+2026-01-03 03:48:30,982 | ALERT | CREATED | Sensitive File | /home/kali/Documents/secret/test.txt | HASH=f05358249d67bfe441cd35c21a91ef889d86c7970072e48190fde74f86136acd
+2026-01-03 03:48:30,983 | ALERT | MODIFIED | Sensitive File | /home/kali/Documents/secret/test.txt | HASH=f05358249d67bfe441cd35c21a91ef889d86c7970072e48190fde74f86136acd

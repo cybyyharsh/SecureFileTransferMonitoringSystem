@@ -1,0 +1,6 @@
+/home/kali/Documents/secret
+/home/kali/Desktop/confidential
+/media
+/mnt
+/home/kali/.ssh
+/etc

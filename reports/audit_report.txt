@@ -1,0 +1,28 @@
+SECURE FILE TRANSFER MONITORING SYSTEM – AUDIT REPORT
+
+Operating System:
+Kali Linux
+
+Monitoring Technique:
+Real-time filesystem monitoring using Python watchdog (inotify)
+
+Summary:
+- File system events monitored successfully
+- Sensitive directories protected using policy-based detection
+- Unauthorized file movement detected
+- File integrity changes identified using SHA-256 hashing
+
+Detected Incidents:
+1. Sensitive file copied from /home/kali/Documents/secret to /media/usb
+2. Unauthorized modification detected on sensitive file
+3. Multiple ALERT events logged and preserved for forensic analysis
+
+Evidence:
+- logs/file_activity.log (full audit log)
+- reports/alerts_only.txt (filtered alerts)
+
+Conclusion:
+The Secure File Transfer Monitoring System successfully detected
+unauthorized file transfers and integrity violations in real time.
+This demonstrates effective data loss prevention and file auditing
+capabilities suitable for SOC and Blue Team operations.
